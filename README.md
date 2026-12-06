@@ -59,7 +59,7 @@ My Microsoft MVP journey began in 2021. [View my official Microsoft MVP profile]
 
 ## GitHub Contributions
 
-Public GitHub activity, refreshed daily with [GitHub Readme Stats Action](https://github.com/stats-organization/github-readme-stats-action). These counts provide context, not a measure of contribution quality.
+Public GitHub activity, refreshed daily: the stats cards with [GitHub Readme Stats Action](https://github.com/stats-organization/github-readme-stats-action) and the contribution snake with [snk](https://github.com/Platane/snk). These counts provide context, not a measure of contribution quality.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/github-stats-dark.svg" />
@@ -72,3 +72,7 @@ Public GitHub activity, refreshed daily with [GitHub Readme Stats Action](https:
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/newbe36524/newbe36524/main/assets/github-snake.svg" />
   <img alt="Animated snake tracing my GitHub contributions" src="https://raw.githubusercontent.com/newbe36524/newbe36524/main/assets/github-snake.svg" />
 </picture>
+
+## License
+
+MIT. See [LICENSE](LICENSE).
