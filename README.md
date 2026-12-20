@@ -1,11 +1,13 @@
 # Hi, I'm Kun Yu (Justin)
 
+![Open to work: Summer 2027 Software Engineering Internship. Profile overview: Hagicode, Microsoft MVP, Northeastern University data analytics studies, 11 years of backend experience](./assets/profile-overview.avif)
+
+**Looking for a Summer 2027 software engineering internship (co-op or internship), in the US or remote.** M.S. in Data Analytics Engineering at Northeastern University, Seattle; expected graduation Winter 2028.
+
 [![Microsoft MVP since 2021](https://img.shields.io/badge/Microsoft_MVP-Since_2021-0078D4?style=flat)](https://mvp.microsoft.com/en-us/mvp/profile/d9f75260-e0d7-eb11-bacb-000d3a154f10)
 [![Dapr contributor, CNCF graduated project](https://img.shields.io/badge/Dapr-45_merged_PRs-0D6EFD?style=flat)](https://github.com/search?q=org%3Adapr+author%3Anewbe36524+type%3Apr+is%3Amerged&type=pullrequests)
 
-**Microsoft MVP since 2021, 45 merged pull requests to Dapr (a CNCF graduated project), and builder of Hagicode, an AI-assisted software engineering workspace.** I work across .NET, TypeScript, distributed systems, and AI-assisted development.
-
-**Looking for a Summer 2027 software engineering internship (co-op or internship), in the US or remote.** M.S. in Data Analytics Engineering at Northeastern University, Seattle; expected graduation Winter 2028.
+**Software engineer with 11 years of backend and distributed systems experience, Microsoft MVP since 2021, and builder of Hagicode, an AI-assisted software engineering workspace.** I am now studying Data Analytics Engineering at Northeastern University, with a focus on reinforcement learning, machine learning, Python, and SQL.
 
 [LinkedIn](https://www.linkedin.com/in/newbe36524/) · [X](https://x.com/newbe36524) · [Dev.to](https://dev.to/newbe36524) · [Email](mailto:newbe36524@hotmail.com)
 
@@ -29,11 +31,6 @@ The main building blocks: the proposal workflow, multi-repository projects with 
 
 [Product overview](https://docs.hagicode.com/product-overview/) · [Documentation](https://docs.hagicode.com)
 
-## Also on the Microsoft Store
-
-- [**ModSift**](https://apps.microsoft.com/detail/9P60K34M7TVH): shows which noteworthy APIs a Steam Workshop mod calls, and where, before you enable it. It scans on your own computer for Escape from Duckov and Probably Stolen mods and reports facts, not verdicts.
-- [**SuperDucky**](https://apps.microsoft.com/detail/9NDBTDKQBX30): an all-in-one mod and save manager for PC games, with built-in mod security scanning, for Escape from Duckov, Probably Stolen and The Binding of Isaac.
-
 ## Open source: Dapr (CNCF graduated)
 
 [Dapr](https://dapr.io/) is a distributed application runtime for portable, event-driven microservices. I maintain its Chinese localization.
@@ -42,12 +39,6 @@ The main building blocks: the proposal workflow, multi-repository projects with 
 - **Release-by-release translation updates,** most recently for Dapr v1.13, v1.15, and v1.17.
 - **Maintainer of the Chinese community docs:** [`dapr-cn/docs`](https://github.com/dapr-cn/docs) has 145 stars and 321 of my commits. Published at [cn.dapr.io](https://cn.dapr.io/) and [docs.dapr.io/zh-hans](https://docs.dapr.io/zh-hans/).
 
-## Open source: Rust and Steamworks
-
-- **Steamworks bindings:** 140 commits to [`steamworks.js`](https://github.com/HagiCode-org/steamworks.js) (Node.js bindings with a Rust core) and [`steamworks-rs`](https://github.com/HagiCode-org/steamworks-rs) (Rust bindings to the Steamworks SDK).
-- **Steam Workshop support:** 12 merged pull requests from December 2025 to November 2026: complete Workshop UGC support, screenshot and preview-file uploads, child and additional-preview queries, a Steam shutdown call, and a documented API reference.
-- **Earlier Rust:** [Nebwe.Tetris](https://github.com/newbe36524/Nebwe.Tetris), a Tetris game written in Rust (16 stars).
-
 ## Recognition and community
 
 - **Microsoft MVP, 2021 to present.** [Official profile](https://mvp.microsoft.com/en-us/mvp/profile/d9f75260-e0d7-eb11-bacb-000d3a154f10).
@@ -55,9 +46,18 @@ The main building blocks: the proposal workflow, multi-repository projects with 
 - [**Newbe.LiveCaptioning**](https://github.com/newbe36524/Newbe.LiveCaptioning): live captions for OBS, written in C# (25 stars).
 - Technical articles for developers: [Dev.to](https://dev.to/newbe36524) · [X](https://x.com/newbe36524).
 
+## Studying: Data Analytics at Northeastern
+
+- **M.S. in Data Analytics Engineering,** Northeastern University, Seattle. Expected graduation Winter 2028.
+- **Current focus:** reinforcement learning, machine learning, Python, and SQL.
+- **Background:** 11 years of backend and distributed systems work, delivering .NET, React, and REST API systems. The coursework adds the data and machine learning side to that engineering base.
+
 ## Technical focus
 
-- **Languages:** C#, TypeScript/JavaScript, Python, Rust
+![Skills and the evidence behind them: data and machine learning, backend and distributed systems, cloud native, AI-assisted development](./assets/skills-and-evidence.avif)
+
+- **Languages:** C#, TypeScript/JavaScript, Python, SQL
+- **Data and machine learning:** reinforcement learning, machine learning, Python, SQL (PostgreSQL, Microsoft SQL Server)
 - **Backend and distributed systems:** .NET, ASP.NET Core, event-driven architecture, event sourcing, automated testing
 - **Cloud and cloud native:** AWS, Microsoft Azure, Dapr, microservices, containers, Kubernetes
 - **Developer experience:** AI-assisted coding, CLI tools, automation, documentation, open-source localization
