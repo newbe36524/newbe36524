@@ -1,77 +1,60 @@
 # Hi, I'm Kun Yu (Justin)
 
-[![Microsoft MVP since 2021](https://img.shields.io/badge/Microsoft_MVP-Since_2021-0078D4?style=flat)](https://mvp.microsoft.com/zh-CN/mvp/profile/d9f75260-e0d7-eb11-bacb-000d3a154f10)
-[![Dapr contributor, CNCF graduated project](https://img.shields.io/badge/Dapr-Contributor-0D6EFD?style=flat)](https://dapr.io/)
+[![Microsoft MVP since 2021](https://img.shields.io/badge/Microsoft_MVP-Since_2021-0078D4?style=flat)](https://mvp.microsoft.com/en-us/mvp/profile/d9f75260-e0d7-eb11-bacb-000d3a154f10)
+[![Dapr contributor, CNCF graduated project](https://img.shields.io/badge/Dapr-45_merged_PRs-0D6EFD?style=flat)](https://github.com/search?q=org%3Adapr+author%3Anewbe36524+type%3Apr+is%3Amerged&type=pullrequests)
 
-**Six years of Microsoft MVP recognition, starting in 2021.** Open-source contributor to **Dapr, a CNCF graduated project**, helping make cloud-native development accessible to Chinese-speaking developers.
+**Microsoft MVP since 2021, 45 merged pull requests to Dapr (a CNCF graduated project), and builder of Hagicode, an AI-assisted software engineering workspace.** I work across .NET, TypeScript, distributed systems, and AI-assisted development.
 
-I build data-driven software systems and developer tools, with a focus on **.NET, distributed systems, and AI-assisted software engineering**.
+**Looking for a Summer 2027 software engineering internship (co-op or internship), in the US or remote.** M.S. in Data Analytics Engineering at Northeastern University, Seattle; expected graduation Winter 2028.
 
-[MVP Profile](https://mvp.microsoft.com/zh-CN/mvp/profile/d9f75260-e0d7-eb11-bacb-000d3a154f10) · [LinkedIn](https://www.linkedin.com/in/newbe36524/) · [Email](mailto:newbe36524@hotmail.com)
+[LinkedIn](https://www.linkedin.com/in/newbe36524/) · [X](https://x.com/newbe36524) · [Dev.to](https://dev.to/newbe36524) · [Email](mailto:newbe36524@hotmail.com)
 
-## Recognition & Open Source
+## Featured: Hagicode
 
-### Microsoft Most Valuable Professional
+[**Hagicode**](https://hagicode.com) is an AI-assisted development workspace that connects a product request to a reviewable proposal, implementation tasks, code changes, and commit history. I build and maintain it end to end.
 
-**2021 onward · Six years of MVP recognition**
+![Hagicode workspace: AI sessions that end in reviewed, committed changes](./assets/workspace-overview.png)
 
-My Microsoft MVP journey began in 2021. [View my official Microsoft MVP profile](https://mvp.microsoft.com/zh-CN/mvp/profile/d9f75260-e0d7-eb11-bacb-000d3a154f10).
+- **Workflow:** proposal → review → implementation → archive, so each change keeps its reasoning next to its code.
+- **Multi-repository and multi-agent:** one session can plan and edit several repositories and drive several Agent CLIs, with durable context between sessions.
+- **Shipped as a product:** a `hagi` command-line tool (TypeScript), a React and Astro web app, a .NET build and packaging system ([hagibuild](https://github.com/HagiCode-org/hagibuild)), documentation, and a [Microsoft Store](https://apps.microsoft.com/detail/9N3PM0N3SVDW) release.
+- **Adoption:** 62 releases of the desktop installer, with more than 4,000 downloads from [GitHub Releases](https://github.com/HagiCode-org/desktop/releases) alone (Microsoft Store and Steam excluded).
+- **Code:** [HagiCode-org on GitHub](https://github.com/HagiCode-org), including the [official site](https://github.com/HagiCode-org/site) (127 stars) and the [CLI](https://github.com/HagiCode-org/cli).
 
-### Dapr / CNCF Graduated Project
+[Product overview](https://docs.hagicode.com/product-overview/) · [Documentation](https://docs.hagicode.com)
 
-[Dapr](https://dapr.io/) is a distributed application runtime for portable, event-driven microservices across cloud and edge environments. My contributions focus on **Chinese documentation and localization**:
+## Also on the Microsoft Store
 
-- Contributed Chinese translations and documentation localization.
-- Maintained the Chinese documentation sites: [cn.dapr.io](https://cn.dapr.io/) and [docs.dapr.io/zh-hans](https://docs.dapr.io/zh-hans/).
-- Helped Chinese-speaking developers access Dapr's distributed-systems concepts, APIs, and operational guidance.
+- [**ModSift**](https://apps.microsoft.com/detail/9P60K34M7TVH): shows which noteworthy APIs a Steam Workshop mod calls, and where, before you enable it. It scans on your own computer for Escape from Duckov and Probably Stolen mods and reports facts, not verdicts.
+- [**SuperDucky**](https://apps.microsoft.com/detail/9NDBTDKQBX30): an all-in-one mod and save manager for PC games, with built-in mod security scanning, for Escape from Duckov, Probably Stolen and The Binding of Isaac.
 
-## Currently
+## Open source: Dapr (CNCF graduated)
 
-- Studying **M.S. in Data Analytics Engineering** at **Northeastern University, Seattle**; expected graduation **Winter 2028**.
-- Based in **Seattle, WA**; open to opportunities across the United States and remote roles.
-- Interested in AI-assisted software engineering, full-stack development, and applied machine learning.
+[Dapr](https://dapr.io/) is a distributed application runtime for portable, event-driven microservices. I maintain its Chinese localization.
 
-## Technical Focus
+- **45 merged pull requests** to `dapr/docs`, `dapr/docs-zh`, `dapr/cli`, and `dapr/dotnet-sdk`, from December 2020 to March 2026.
+- **Release-by-release translation updates,** most recently for Dapr v1.13, v1.15, and v1.17.
+- **Maintainer of the Chinese community docs:** [`dapr-cn/docs`](https://github.com/dapr-cn/docs) has 145 stars and 321 of my commits. Published at [cn.dapr.io](https://cn.dapr.io/) and [docs.dapr.io/zh-hans](https://docs.dapr.io/zh-hans/).
 
-- **Languages:** C#, Python, TypeScript/JavaScript, Rust
-- **Backend & Distributed Systems:** .NET, ASP.NET Core, event-driven architecture, event sourcing, automated testing
-- **Cloud Native:** Dapr, microservices, containers, Kubernetes
-- **Cloud Platforms:** AWS, Microsoft Azure, Alibaba Cloud, Tencent Cloud
-- **Developer Experience:** AI-assisted coding, CLI tools, automation, documentation, open-source localization
+## Open source: Rust and Steamworks
 
-## Other Work
+- **Steamworks bindings:** 140 commits to [`steamworks.js`](https://github.com/HagiCode-org/steamworks.js) (Node.js bindings with a Rust core) and [`steamworks-rs`](https://github.com/HagiCode-org/steamworks-rs) (Rust bindings to the Steamworks SDK).
+- **Steam Workshop support:** 12 merged pull requests from December 2025 to November 2026: complete Workshop UGC support, screenshot and preview-file uploads, child and additional-preview queries, a Steam shutdown call, and a documented API reference.
+- **Earlier Rust:** [Nebwe.Tetris](https://github.com/newbe36524/Nebwe.Tetris), a Tetris game written in Rust (16 stars).
 
-**[Hagicode](https://hagicode.com)** — An AI-assisted development workspace connecting product requests with reviewable proposals, implementation tasks, code changes, and commit history. Built workflows for repository understanding, multi-repository coordination, durable context, and multiple Agent CLIs.
+## Recognition and community
 
-[Product overview](https://docs.hagicode.com/product-overview/) · [Microsoft Store](https://apps.microsoft.com/detail/9N3PM0N3SVDW)
+- **Microsoft MVP, 2021 to present.** [Official profile](https://mvp.microsoft.com/en-us/mvp/profile/d9f75260-e0d7-eb11-bacb-000d3a154f10).
+- [**MVP-on-board**](https://github.com/newbe36524/MVP-on-board): a guide for new Microsoft MVPs (45 stars, 15 forks).
+- [**Newbe.LiveCaptioning**](https://github.com/newbe36524/Newbe.LiveCaptioning): live captions for OBS, written in C# (25 stars).
+- Technical articles for developers: [Dev.to](https://dev.to/newbe36524) · [X](https://x.com/newbe36524).
 
-## Writing & Connect
+## Technical focus
 
-[Dev.to](https://dev.to/newbe36524) · [CNBlogs](https://www.cnblogs.com/newbe36524) · [Juejin](https://juejin.cn/user/2682464104098654) · [X](https://x.com/newbe36524)
-
-<details>
-<summary>More writing, video, and social channels</summary>
-
-- **Writing:** [Zhihu](https://www.zhihu.com/people/newbe36524) · [CSDN](https://blog.csdn.net/pianzide1117) · [InfoQ](https://www.infoq.cn/u/newbe36524/publish) · [SegmentFault](https://segmentfault.com/u/newbe36524) · [Tencent Cloud](https://cloud.tencent.com/developer/user/1583778) · [OSCHINA](https://my.oschina.net/newbe36524)
-- **Video & Social:** [YouTube](https://www.youtube.com/@hagicode) · [Bilibili](https://space.bilibili.com/272265720) · [Facebook](https://www.facebook.com/people/Kun-Yu/pfbid02fzvdy61wDjDrzVzDTsenicHqxkQn3E9mXH3HoRzVccxFH8ms7XyrYZ5idqHzdTaKl/) · [Xiaohongshu](https://www.xiaohongshu.com/user/profile/665e764800000000030320b6)
-
-</details>
-
-## GitHub Contributions
-
-Public GitHub activity, refreshed daily: the stats cards with [GitHub Readme Stats Action](https://github.com/stats-organization/github-readme-stats-action) and the contribution snake with [snk](https://github.com/Platane/snk). These counts provide context, not a measure of contribution quality.
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/github-stats-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/github-stats.svg" />
-  <img alt="Public GitHub statistics for newbe36524: stars, commits, pull requests, issues, and repositories contributed to" src="./assets/github-stats.svg" />
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/newbe36524/newbe36524/main/assets/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/newbe36524/newbe36524/main/assets/github-snake.svg" />
-  <img alt="Animated snake tracing my GitHub contributions" src="https://raw.githubusercontent.com/newbe36524/newbe36524/main/assets/github-snake.svg" />
-</picture>
+- **Languages:** C#, TypeScript/JavaScript, Python, Rust
+- **Backend and distributed systems:** .NET, ASP.NET Core, event-driven architecture, event sourcing, automated testing
+- **Cloud and cloud native:** AWS, Microsoft Azure, Dapr, microservices, containers, Kubernetes
+- **Developer experience:** AI-assisted coding, CLI tools, automation, documentation, open-source localization
 
 ## License
 
