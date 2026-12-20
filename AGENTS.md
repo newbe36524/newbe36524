@@ -8,9 +8,9 @@ The GitHub profile repository for `newbe36524` (the repo with the same name as t
 
 ## Layout
 
-- `README.md`: the profile page, written by hand. It shows `assets/workspace-overview.png`. Its numbers (45 merged Dapr PRs, star counts, desktop release downloads, commit counts) come from the GitHub API and go stale; re-check them before changing the text.
+- `README.md`: the profile page, written by hand. It shows `assets/hagicode-session-board.avif` and `assets/hagicode-building-blocks.avif`. Its numbers (45 merged Dapr PRs, star counts, desktop release downloads, commit counts) come from the GitHub API and go stale; re-check them before changing the text.
 - `LICENSE`: MIT.
-- `assets/`: images for the README, all hand-placed. Only `workspace-overview.png` is left; the unused screenshots were removed (they stay in Git history).
+- `assets/`: images for the README, all hand-placed, AVIF at 1600 px wide. Both come from the English demo screenshots in the HagiCode docs repository (`docs/store-screenshots/en-US/`: `01-session-board` for the first, a 2x2 of `05`, `07`, `08`, `10` for the second). Use only demo-data screenshots, never real project names. Referenced by relative path, GitHub serves AVIF as `image/avif`; do not switch to an external URL without re-testing. Earlier screenshots were removed (they stay in Git history).
 - `.github/settings.yml`: settings for the GitHub Settings app. Only `description` is set; the rest is commented template. The app is installed and applies it to the repository description.
 - `.gitea/workflows/sync-main-2way.yml`: two-way sync of `main` between the NAS and GitHub.
 

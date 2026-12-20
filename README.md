@@ -13,13 +13,19 @@
 
 [**Hagicode**](https://hagicode.com) is an AI-assisted development workspace that connects a product request to a reviewable proposal, implementation tasks, code changes, and commit history. I build and maintain it end to end.
 
-![Hagicode workspace: AI sessions that end in reviewed, committed changes](./assets/workspace-overview.png)
+![Hagicode session board: each change moves from proposal and review to execution to archive, across several repositories](./assets/hagicode-session-board.avif)
 
 - **Workflow:** proposal → review → implementation → archive, so each change keeps its reasoning next to its code.
 - **Multi-repository and multi-agent:** one session can plan and edit several repositories and drive several Agent CLIs, with durable context between sessions.
 - **Shipped as a product:** a `hagi` command-line tool (TypeScript), a React and Astro web app, a .NET build and packaging system ([hagibuild](https://github.com/HagiCode-org/hagibuild)), documentation, and a [Microsoft Store](https://apps.microsoft.com/detail/9N3PM0N3SVDW) release.
 - **Adoption:** 62 releases of the desktop installer, with more than 4,000 downloads from [GitHub Releases](https://github.com/HagiCode-org/desktop/releases) alone (Microsoft Store and Steam excluded).
 - **Code:** [HagiCode-org on GitHub](https://github.com/HagiCode-org), including the [official site](https://github.com/HagiCode-org/site) (127 stars) and the [CLI](https://github.com/HagiCode-org/cli).
+
+The main building blocks: the proposal workflow, multi-repository projects with Super Commit, several Agent CLIs side by side, and installable skills.
+
+![Hagicode building blocks: proposal workflow, multi-repository projects, Agent CLIs, skills gallery](./assets/hagicode-building-blocks.avif)
+
+*Screenshots show a demo workspace; project names are placeholders.*
 
 [Product overview](https://docs.hagicode.com/product-overview/) · [Documentation](https://docs.hagicode.com)
 
