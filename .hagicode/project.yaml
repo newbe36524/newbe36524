@@ -1,3 +1,4 @@
 skillKits:
 - writer
 - hagicode-extend: { workflow: local-hub-source-2way }
+- newbe:pas-if
